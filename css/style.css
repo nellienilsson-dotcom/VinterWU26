@@ -5,7 +5,7 @@
     height: 150vh;
     width: 100%;
     grid-template-columns: 20% 20% 20% 20% 20% ;
-    grid-template-rows: 15% 20% 10% 20% 20% 50% 20%;
+    grid-template-rows: 15% 20% 10% 20% 30% 50% 20% 20%;
     grid-template-areas: 
     'hd nav nav nav nav'
     'as as ma ma ma'
@@ -13,6 +13,7 @@
     'as as ma ma ma'
     'as as se se se'
     'ct ct ct ct ct'
+    'pt pt pt pt pt'
     'ft ft ft ft ft'
 
 }
@@ -65,7 +66,7 @@ aside{
 
 main{
     grid-area: ma;
-    background-color: cornflowerblue;
+    background-color: aqua;
 }
 
 section{
@@ -93,18 +94,66 @@ content{
 .cirklar{
     height: 100%;
     display: flex;
-    align-items: center;
-    justify-content: space-evenly;
+    align-items:end;
+    justify-content: space-around;
 }
 
 .cirkel{
     width: 300px;
     height: 300px;
-    background-color: aqua;
     border-radius: 100%;
+    border-color: rgb(74, 16, 21);
+    border-width: 10px;
+    border-style: solid;
+}
+
+.bild1{
+    background-image: url(/img/hamilton\ webb.jpg);
+}
+
+.bild2{
+    background-image: url(/img/phantom\ of\ the\ opera\ webb.jpg);
+}
+
+.bild3{
+    background-image: url(/img/heathers\ webb.jpg);
+}
+
+part{
+    grid-area: pt;
+    background-color:rgba(158, 35, 45, 1);
+}
+
+.divtext{
+    height: 60%;
+    display: flex;
+    margin-top: 30px;
+    justify-content:space-around;
+}
+
+.namnbox{
+    width: 220px;
+    height: 60px;
+    background-color: rgb(221, 185, 130);
+    text-align: center;
+    border-radius: 20px;
+}
+
+.sid2{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.sid2text{ 
+    height: 50px;
+    width: 30%;
+    background-color: rgba(221, 185, 130, 0.463);
 }
 
 footer{
     grid-area: ft;
-    background-color: rgb(168, 140, 30);
+    background-color: rgb(105, 23, 30);
 }

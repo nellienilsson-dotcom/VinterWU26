@@ -32,16 +32,19 @@ nav{
 
 main{
     grid-area: ma;
-    background-color: aquamarine;
     display: flex;
     justify-content: center;
+    background-image: url(/img/gruppbild\ webb.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
 }
 
 
 .box1{
     height: 54px;
     width: 25%;
-    background-color: bisque;
+    background-color: rgba(255, 228, 196, 0.621);
     margin-top: 8%;
     text-align: center;
     padding-top: 30px;
@@ -110,8 +113,10 @@ aside{
     padding-top: 60px;
     box-sizing: border-box;
     border-radius: 20px;
+}
 
-
+.bild1{
+    background-image: url(/img/göteborgsoperan\ webb\ svartvitt\ kopiera.jpg);
 }
 
 footer{
