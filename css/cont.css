@@ -47,8 +47,11 @@ main{
     background-color: rgba(255, 228, 196, 0.621);
     margin-top: 8%;
     text-align: center;
-    padding-top: 30px;
+    padding-top: 27px;
     border-radius: 60px;
+    font-size: 26px;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.653);
 
 }
 
@@ -72,7 +75,24 @@ section{
     height: 80%;
     background-color: aquamarine;
     justify-content: center;
+    font-weight: bold;
+    color:rgba(0, 0, 0, 0.479)
 
+}
+
+.bild2{
+    background-image: url(/img/fancy\ frame\ test\ 3.png);
+    max-width: 30%;
+    max-height: 80%;
+
+}
+
+.bild3{
+    background-image: url(/img/headshot\ webb\ 4.png);
+}
+
+.bild4{
+    background-image: url(/img/headshot\ webb\ 3.png);
 }
 
 .textbox{
@@ -85,6 +105,7 @@ section{
 
 
 }
+
 
 aside{
     grid-area: as;
@@ -110,9 +131,12 @@ aside{
     margin-left: 30%;
     position: absolute;
     text-align: center;
-    padding-top: 60px;
+    padding: 60px;
     box-sizing: border-box;
     border-radius: 20px;
+    color: rgba(0, 0, 0, 0.74);
+    font-weight: light;
+    line-height: 1.6;
 }
 
 .bild1{
