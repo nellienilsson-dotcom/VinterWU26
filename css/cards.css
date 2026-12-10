@@ -35,37 +35,97 @@ main{
     background-color: azure;
     height: 100px;
     width: 300px;
+    text-align: center;
 }
 
 section{
     grid-area: se;
-    background-color: chocolate;
+    background-color: rgba(158, 35, 45, 1);
 }
 
 
-.cards{
-    grid: se;
-    width: 100%;
-    height: 100%;
-    box-sizing: border-box;
-    padding: 30px;
-    display: grid;
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
     grid-template-columns: repeat(3, 300px);
-    justify-content: space-between;
-    align-content: space-evenly;
+    grid-template-rows: repeat(2, 300px);
 }
 
-.card{
-    background-color: chartreuse;
-    height: 400px;
-    width: 300px;
-    padding: 20px;
-    border-radius: 10px;
+
+.card {
+    background: rgb(0, 0, 0);
+    color: rgba(255, 255, 255, 0.493);
+    width: 30%;
+    height: 45%;
+    margin: 10px;
+    border-radius: 15px;
+    text-align: center;
+    margin-top: 25px;
 }
 
-.card_text{
-    margin-top: 20px;
+
+.card-image {
+    height: 170px;
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
 }
+
+
+.card-1 {
+    background-image: url(/img/phantom\ of\ the\ opera\ webb.jpg);
+}
+
+
+.card-2 {
+    background-image: url(/img/heathers\ webb.jpg);
+}
+
+
+.card-3 {
+    background-image: url(../img/image.png);
+}
+
+.card-4 {
+    background-image: url(/img/phantom\ of\ the\ opera\ webb.jpg);
+}
+
+
+.card-5 {
+    background-image: url(/img/miss-saigon\ webb.jpg);
+}
+
+
+.card-6 {
+    background-image: url(/img/madame\ butterfly\ webb.jpg);
+}
+
+
+.card p {
+    padding: 10px;
+}
+
+
+.card a {
+    background-color: rgb(61, 29, 29);
+    color: rgb(117, 37, 37);
+    font-weight: bold;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
+}
+
+
+.card:hover {
+    background-color: rgb(0, 0, 0);
+    color: rgba(255, 255, 255, 0.493);
+    cursor: pointer;
+    transform: scale(1.30);
+    transition: all 1s ease;
+}
+
 
 footer{
     grid-area: ft;

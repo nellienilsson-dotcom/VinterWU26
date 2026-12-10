@@ -5,7 +5,7 @@
     height: 150vh;
     width: 100%;
     grid-template-columns: 20% 20% 20% 20% 20% ;
-    grid-template-rows: 15% 20% 30% 20% 20% 40% 10% 10% 10%;
+    grid-template-rows: 15% 20% 30% 20% 45% 40% 10% 10% 10%;
     grid-template-areas:
     'hd nav nav nav nav'
     'ma ma ma ma ma'
@@ -50,7 +50,7 @@ main{
     padding-top: 27px;
     border-radius: 60px;
     font-size: 26px;
-    font-weight: bold;
+    font-weight: bolder;
     color: rgba(0, 0, 0, 0.653);
 
 }
@@ -73,7 +73,7 @@ section{
     display: flex;
     width: 30%;
     height: 80%;
-    background-color: aquamarine;
+    background-color: rgb(88, 19, 25);
     justify-content: center;
     font-weight: bold;
     color:rgba(0, 0, 0, 0.479)
@@ -84,21 +84,31 @@ section{
     background-image: url(/img/fancy\ frame\ test\ 3.png);
     max-width: 30%;
     max-height: 80%;
+    background-size: cover;
+    align-items: end;
+    box-shadow: 20px 15px 10px rgba(0, 0, 0, 0.297);
 
 }
 
 .bild3{
     background-image: url(/img/headshot\ webb\ 4.png);
+    background-size: cover;
+    align-items: end;
+    box-shadow: 20px 15px 10px rgba(0, 0, 0, 0.297);
 }
 
 .bild4{
     background-image: url(/img/headshot\ webb\ 3.png);
+    background-size: cover;
+    align-items: end;
+    box-shadow: 20px 15px 10px rgba(0, 0, 0, 0.297);
+    
 }
 
 .textbox{
     height: 35px;
     width: 55%;
-    margin-top: 280px;
+    margin-bottom: 20px;
     background-color: bisque;
     text-align: center;
     padding-top: 12px;
@@ -120,6 +130,7 @@ aside{
     background-color: aquamarine;
     margin-left: 60px;
     display: flex;
+    box-shadow: 35px 15px 10px rgba(0, 0, 0, 0.507);
 
 }
 
@@ -141,6 +152,7 @@ aside{
 
 .bild1{
     background-image: url(/img/göteborgsoperan\ webb\ svartvitt\ kopiera.jpg);
+    background-size: cover;
 }
 
 footer{
