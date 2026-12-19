@@ -45,6 +45,12 @@ nav{
 
 }
 
+p{
+    color: rgba(0, 0, 0, 0.683);
+    font-weight:bolder;
+    
+}
+
 #titleimg{
     height: 100%;
     width: 100%;
@@ -177,5 +183,14 @@ aside{
 
 footer{
     grid-area: ft;
-    background-color: rgb(88, 19, 25);
+    display: flex;
+    justify-content: left;
+
+}
+
+#foottext{
+    width: 400px;
+    height: 100px;
+    margin-left: 40px;
+
 }

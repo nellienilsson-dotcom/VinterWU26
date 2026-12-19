@@ -64,7 +64,8 @@ aside{
     width: 30%;
     background-color:rgb(221, 185, 130);
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    justify-content: space-between;
     align-items: center;
 
 }
@@ -75,15 +76,29 @@ aside{
     width: 100%;
     background-color: rgb(105, 23, 30);
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
+    font-size: 1000%;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif ;
+    color: rgba(0, 0, 0, 0.742);
 
 }
 
+.textbox1{
+    background-color:antiquewhite;
+    height: 135px;
+    width: 250px;
+    text-align: center;
+    margin-top: 45px;
+}
+
 .biljettbox{
-    height: 20px;
-    width: 20px;
+    height: 70px;
+    width: 250px;
     background-color: antiquewhite;
+    text-align: center;
+    margin-bottom: 45px;
+
 }
 
 main{
@@ -111,7 +126,7 @@ section{
 
 .setext1{
     text-align: center;
-    padding: 50px;
+    padding: 25px;
 }
 
 .setext2{
@@ -198,5 +213,14 @@ p{
 
 footer{
     grid-area: ft;
-    background-color: rgb(105, 23, 30);
+    display: flex;
+    justify-content: left;
+
+}
+
+#foottext{
+    width: 400px;
+    height: 100px;
+    margin-left: 40px;
+
 }
