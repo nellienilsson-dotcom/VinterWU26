@@ -178,7 +178,6 @@ part{
 .divtext{
     height: 60%;
     display: flex;
-    margin-top: 30px;
     justify-content:space-around;
     align-items: center;
 }
